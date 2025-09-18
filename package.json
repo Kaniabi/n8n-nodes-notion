@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-kaniabi-notion",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Custom n8n node for Notion, fully independent, named KaniabiNotion. Implements Notion API v2 with custom credentials and utilities.",
   "keywords": [
     "n8n-community-node-package",
