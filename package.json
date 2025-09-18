@@ -1,19 +1,24 @@
 {
-  "name": "n8n-nodes-<...>",
-  "version": "0.1.0",
-  "description": "",
+  "name": "n8n-nodes-kaniabi-notion",
+  "version": "0.1.1",
+  "description": "Custom n8n node for Notion, fully independent, named KaniabiNotion. Implements Notion API v2 with custom credentials and utilities.",
   "keywords": [
-    "n8n-community-node-package"
+    "n8n-community-node-package",
+    "notion",
+    "kaniabi",
+    "custom-node",
+    "n8n",
+    "automation"
   ],
   "license": "MIT",
   "homepage": "",
   "author": {
-    "name": "",
-    "email": ""
+    "name": "Alexandre Andrade (Kaniabi)",
+    "email": "kaniabi@gmail.com"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/<...>/n8n-nodes-<...>.git"
+    "url": "https://github.com/Kaniabi/n8n-nodes-notion.git"
   },
   "engines": {
     "node": ">=20.15"
@@ -32,13 +37,9 @@
   ],
   "n8n": {
     "n8nNodesApiVersion": 1,
-    "credentials": [
-      "dist/credentials/ExampleCredentialsApi.credentials.js",
-      "dist/credentials/HttpBinApi.credentials.js"
-    ],
+    "credentials": [],
     "nodes": [
-      "dist/nodes/ExampleNode/ExampleNode.node.js",
-      "dist/nodes/HttpBin/HttpBin.node.js"
+      "dist/nodes/KaniabiNotion/KaniabiNotion.node.js"
     ]
   },
   "devDependencies": {
